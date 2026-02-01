@@ -32,6 +32,7 @@ Your plugin will need a few dependencies to compile:
     <dependency>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter</artifactId>
+        <version>3.3.5</version>
     </dependency>
 </dependencies>
 ```
