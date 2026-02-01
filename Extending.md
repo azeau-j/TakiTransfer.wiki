@@ -11,6 +11,14 @@ Your plugin will need a few dependencies to compile:
 
 #### Maven
 ```xml
+<repositories>
+    <repository>
+        <id>github</id>
+        <name>GitHub Packages</name>
+        <url>https://maven.pkg.github.com/azeau-j/TakiTransfer</url>
+    </repository>
+</repositories>
+
 <dependencies>
     <!-- TakiTransfer SDK -->
     <dependency>
@@ -30,6 +38,18 @@ Your plugin will need a few dependencies to compile:
 
 #### Gradle
 ```groovy
+repositories {
+    maven {
+        url 'https://maven.pkg.github.com/azeau-j/TakiTransfer'
+        credentials {
+            username = project.findProperty("gpr.user") ?: System.getenv("GITHUB_USERNAME")
+            password = project.findProperty("gpr.token") ?: System.getenv("GITHUB_TOKEN")
+        }
+    }
+
+    mavenCentral()
+}
+
 dependencies {
     // TakiTransfer core
     compileOnly 'com.azeauj:takitransfer-sdk:VERSION'
