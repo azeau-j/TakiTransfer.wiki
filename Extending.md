@@ -60,6 +60,8 @@ dependencies {
 }
 ```
 
+Since dependencies are host on github you will need to setup, your maven/gradle login to github. You can follow this [Guide](https://docs.github.com/fr/packages/working-with-a-github-packages-registry)
+
 ### 2. Create a Custom Storage Provider
 All storage plugins must implement the StorageProvider interface:
 
